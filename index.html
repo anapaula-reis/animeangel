@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnimeAngel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dark">
+
+<header>
+    <h1>🌸 AnimeAngel</h1>
+    <nav>
+        <button onclick="mostrar('home')">Home</button>
+        <button onclick="mostrar('animes')">Animes</button>
+        <button onclick="toggleTema()">🌙</button>
+        <button onclick="logout()">Sair</button>
+
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="pagina">
+
+    <div class="home-wrapper">
+
+        <div class="home-container">
+            <div class="home-texto">
+                <h2>Seu universo mágico de animes ✨</h2>
+                <p>Recomendações, romances, ação e emoção em um só lugar.</p>
+
+                <ul class="home-info">
+                    <li>🌸 Conteúdo exclusivo</li>
+                    <li>🎥 Animes legendados</li>
+                    <li>💖 Criado por mulher otaku</li>
+                </ul>
+
+                <button class="btn" onclick="mostrar('animes')">
+                    Explorar Animes
+                </button>
+            </div>
+
+            <div class="home-imagem">
+                <img src="img/tomoi.jpeg" alt="Anime">
+            </div>
+        </div>
+    </p>
+
+<div class="home-extra">
+
+    <!-- CARROSSEL -->
+    <div class="carrossel">
+        <img src="img/kamisama.jpg" alt="Kamisama Hajimemashita">
+        <img src="img/bananafish.jpeg" alt="Banana Fish">
+        <img src="img/darlinginthefranxx.jpeg" alt="Darling in the Franxx">
+        <img src="img/diariodeumaapotecaria.jpeg" alt="Diário de uma Apotecária">
+    </div>
+
+    <!-- STATS -->
+    <div class="stat">
+    <h3 class="contador" data-numero="+120">0</h3>
+    <p>Animes recomendados</p>
+    </div>
+
+   <div class="stat">
+    <h3 class="contador" data-numero="+875">0</h3>
+    <p>Favoritos da comunidade</p>
+   </div>
+
+   <div class="stat">
+    <h3 class="contador" data-numero="+980">0</h3>
+    <p>Usuários otakus</p>
+   </div>
+
+</div>
+    <p id="fraseAnime" class="frase-home"></p>
+
+ <footer class="footer-home">
+    <p>
+        Criado com 💖 por <strong>Ana Paula</strong><br>
+        📍 São Luís - MA<br>
+        ✉️ <a href="mailto:anapaula2005reis@gmail.com">
+            anapaula2005reis@gmail.com
+        </a>
+        </footer>
+    </div>
+</section>
+
+    
+</section>
+
+<!-- ANIMES -->
+<section id="animes" class="pagina">
+    <div class="cards">
+
+        <div class="card" onclick="assistir('kamisama')">
+            <img src="img/kamisama.jpg">
+            <h3>Kamisama Hajimemashita</h3>
+            <span onclick="favoritar(event,'Kamisama')">❤️</span>
+        </div>
+
+        <div class="card" onclick="assistir('bananafish')">
+            <img src="img/bananafish.jpeg">
+            <h3>Banana Fish</h3>
+            <span onclick="favoritar(event,'Banana Fish')">❤️</span>
+        </div>
+
+        <div class="card" onclick="assistir('darling')">
+            <img src="img/darlinginthefranxx.jpeg">
+            <h3>Darling in the Franxx</h3>
+            <span onclick="favoritar(event,'Darling in the Franxx')">❤️</span>
+        </div>
+
+        <div class="card" onclick="assistir('apotecaria')">
+            <img src="img/diariodeumaapotecaria.jpeg">
+            <h3>Diário de uma Apotecária</h3>
+            <span onclick="favoritar(event,'Apotecária')">❤️</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- ASSISTIR -->
+<section id="assistir" class="pagina">
+    <h2 id="tituloAnime"></h2>
+    <video id="videoAnime" controls></video>
+
+    <div class="spoiler">
+        <h4>Spoiler leve</h4>
+        <p id="spoilerTexto"></p>
+    </div>
+
+    <!-- COMENTÁRIOS -->
+    <div class="comentarios">
+        <h4>Comentários</h4>
+        <textarea id="comentarioTexto" placeholder="Escreva seu comentário..."></textarea>
+        <button onclick="enviarComentario()">Enviar</button>
+        <ul id="listaComentarios"></ul>
+    </div>
+</section>
+
+
+<!-- LOGIN -->
+<section id="login" class="pagina ativa">
+    <div class="login-box">
+        <h2>🌸 Login AnimeAngel</h2>
+
+        <input type="email" id="email" placeholder="Seu e-mail">
+        <input type="password" id="senha" placeholder="Sua senha">
+
+        <button onclick="login()">Entrar</button>
+        <button onclick="cadastrar()">Cadastrar</button>
+
+        <p id="loginErro"></p>
+    </div>
+</section>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
